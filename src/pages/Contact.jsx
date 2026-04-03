@@ -52,12 +52,6 @@ const socialLinks = [
     href: "https://www.youtube.com/channel/UCUeWzeheVkI79Mzz4YoZiZA",
     color: "hover:border-red-500 hover:text-red-500",
   },
-  {
-    icon: Mail,
-    label: "Email",
-    href: "mailto:pachelaxman22@gmail.com",
-    color: "hover:border-primary-500 hover:text-primary-500",
-  },
 ];
 
 export default function Contact() {
