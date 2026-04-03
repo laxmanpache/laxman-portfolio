@@ -9,7 +9,7 @@ const projects = [
       "A full-stack blog application built with modern web technologies. Features include creating, reading, and managing blog posts with a clean, responsive interface.",
     tags: ["React", "Node.js", "MongoDB", "Express"],
     liveUrl: "https://nextblog-bay-beta.vercel.app/",
-    githubUrl: "https://github.com/laxmanpache",
+    githubUrl: "https://github.com/laxmanpache/nextblog",
     gradient: "from-primary-500 to-accent-purple",
     accent: "text-primary-500",
   },
