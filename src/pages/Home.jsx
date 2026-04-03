@@ -66,9 +66,6 @@ export default function Home() {
                   />
                 </div>
               </div>
-              <div className="absolute -right-2 -bottom-1 rounded-full bg-accent-green p-1.5 ring-4 ring-[var(--bg)]">
-                <Sparkles size={14} className="text-white" />
-              </div>
             </div>
           </div>
 
@@ -101,14 +98,14 @@ export default function Home() {
                 className="transition-transform group-hover:translate-x-1"
               />
             </Link>
-            <a
+            {/* <a
               href="/resume.pdf"
               download
               className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--card-bg)] px-6 py-3 text-sm font-semibold text-[var(--text-heading)] transition-all duration-200 hover:border-primary-300 hover:bg-primary-50 hover:-translate-y-0.5 cursor-pointer dark:hover:bg-primary-900/20"
             >
               <Download size={16} />
               Download Resume
-            </a>
+            </a> */}
           </div>
 
           {/* Social links */}
