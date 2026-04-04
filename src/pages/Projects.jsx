@@ -1,13 +1,25 @@
 import { ExternalLink, Rocket } from "lucide-react";
 import { GithubIcon } from "../components/SocialIcons";
+import { isEmpty } from "lodash";
+
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
 const projects = [
   {
+    title: "Flipkart Clone",
+    description:
+      "A full-stack e-commerce application replicating Flipkart's core features. Built with React for the frontend and Firebase for backend services, it includes user authentication, product browsing, shopping cart, and order management.",
+    tags: ["React", "Node.js", "MongoDB", "Express"],
+    liveUrl: "",
+    githubUrl: "https://github.com/laxmanpache/flipkartclone",
+    gradient: "from-primary-500 to-accent-purple",
+    accent: "text-primary-500",
+  },
+  {
     title: "NextBlog",
     description:
       "A full-stack blog application built with modern web technologies. Features include creating, reading, and managing blog posts with a clean, responsive interface.",
-    tags: ["React", "Node.js", "MongoDB", "Express"],
+    tags: ["React", "Firebase"],
     liveUrl: "https://nextblog-bay-beta.vercel.app/",
     githubUrl: "https://github.com/laxmanpache/nextblog",
     gradient: "from-primary-500 to-accent-purple",
@@ -77,15 +89,17 @@ export default function Projects() {
 
               {/* Links */}
               <div className="mt-6 flex gap-3">
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg gradient-bg px-4 py-2 text-sm font-semibold text-white transition-all hover:shadow-lg hover:shadow-primary-500/25 hover:-translate-y-0.5"
-                >
-                  <ExternalLink size={14} />
-                  Live Demo
-                </a>
+                {!isEmpty(project?.liveUrl) && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg gradient-bg px-4 py-2 text-sm font-semibold text-white transition-all hover:shadow-lg hover:shadow-primary-500/25 hover:-translate-y-0.5"
+                  >
+                    <ExternalLink size={14} />
+                    Live Demo
+                  </a>
+                )}
                 <a
                   href={project.githubUrl}
                   target="_blank"
